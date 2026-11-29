@@ -57,3 +57,7 @@ TestResult.xml
 nunit-*.xml
 bin/
 obj/
+
+ROTEIRO.md
+duvidas.md
+*.json
